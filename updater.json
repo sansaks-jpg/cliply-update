@@ -1,11 +1,11 @@
 {
-  "version": "v0.4.3",
-  "notes": "Pembaruan rilis versi v0.4.3",
-  "pub_date": "2026-08-02T05:32:58Z",
+  "version": "v0.4.4",
+  "notes": "Pembaruan rilis versi v0.4.4",
+  "pub_date": "2026-08-02T15:08:36Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQ1V1UnBrOG1DOWMxbFpFVDNwRytDKzRzeGxZd3J3SEg3bUkvNzZDbGRmK3QzbHBoSitHV2d2cGQ4VXdEMnNpUmhHNE9hZTJnMGk0R3lnK0hmYzdEcStSV2tLcGtiZkFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg1NjQ4NzY1CWZpbGU6Q2xpcGx5XzAuNC4zX3g2NC1zZXR1cC5uc2lzLnppcApoT0laRVBYeXRNSlNtejZtd0t3bjgrSEhRWUdhcloxRTY2N21nd0lPRUtReFpMWTk0Q0UvcWNVTEszTDVaWGZlSkxld1M4WnpQS3BDZ1F0dWR5dzdEZz09Cg==",
-      "url": "https://github.com/sansaks-jpg/cliply-update/releases/download/v0.4.3/Cliply_0.4.3_x64-setup.nsis.zip"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQ1V1UnBrOG1DOWNuKzBQZTgwSWtDSVNBemZaZWVuSG94aFBEM1VxbmR4UVIzN2ErVzZqYTI4YkpKbXhYcmltenYzWW1UQkQ2SWlOM0pSei9OTmV3ZXFzV1pkaHBRZFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg1NjgzMjk0CWZpbGU6Q2xpcGx5XzAuNC40X3g2NC1zZXR1cC5uc2lzLnppcApmYm1lZjhDdytaOE9URVE3VFJvakt4TGUzVk85RjUzR2Rwcmw4a3ROQk91bFh1TUlaUmFCNmtEVjNvZ0liQWJSbS9jVXpueUxqNjY3TVVhY3BiQXRBQT09Cg==",
+      "url": "https://github.com/sansaks-jpg/cliply-update/releases/download/v0.4.4/Cliply_0.4.4_x64-setup.nsis.zip"
     }
   }
 }
